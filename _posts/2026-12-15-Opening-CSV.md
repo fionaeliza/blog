@@ -31,7 +31,8 @@ We can make use of any IDE we would like, but I have downloaded Anaconda and I a
 The below code should be in the .py file. Notice, I have included the full path to the CSV file. If your .py file is not in the same directory, you should use the full path. Otherwise you can simply put “MyData.csv” instead of the full path.
 
 
-```"""
+```
+"""
 Created on Tue Dec 15 13:50:07 2026
 
 @author: deanf
@@ -63,4 +64,5 @@ for col in df.columns.to_list():
 df = df.drop(columns=to_delete)
 
 #print the df so you can see the changes. Longer column names do not exist.
-print(df)```
+print(df)
+```
