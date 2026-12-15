@@ -34,6 +34,8 @@ Once you have saved it with the appropriate name in Spyder it should look someth
 
 ![Spyder_run]({{ '/photos/Module1/Spyder_run.png' | relative_url }})
 
+## Run the Program
+
 After hitting run, in the bottom right corner you should see a Console window. If you do not, navigate to Window > Panes > IPython Console should be check boxed. You can see in the photo below our code ran. First it printed a list of the original columns. Then it printed the dataframe that we got after deleting the longer column names (> 6 characters).
 
 ![Spyder_console]({{ '/photos/Module1/Spyder_console.png' | relative_url }})
