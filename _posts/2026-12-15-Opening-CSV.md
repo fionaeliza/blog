@@ -30,6 +30,4 @@ We can make use of any IDE we would like, but I have downloaded Anaconda and I a
 
 The below code should be in the .py file. Notice, I have included the full path to the CSV file. If your .py file is not in the same directory, you should use the full path. Otherwise you can simply put “MyData.csv” instead of the full path.
 
-{% highlight python %}
-{% include python/FionaDean_Module1.py %}
-{% endhighlight %}
+{% include python/FionaDean_Module1.md %}
