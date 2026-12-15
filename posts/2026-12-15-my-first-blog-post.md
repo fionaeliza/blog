@@ -10,6 +10,8 @@ Welcome to my blog!
 
 This is my very first post using GitHub Pages and Minima.
 
+<!--more-->
+
 ## A Little About Me
 
 Here's where I can write whatever I want.
