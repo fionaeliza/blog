@@ -6,8 +6,6 @@ tags:
   - Module1
 ---
 
-## Opening a CSV in Python Pandas
-
 In this post, I'll walk through how to open a CSV file using Python and pandas.
 
 <!--more-->
