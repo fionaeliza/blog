@@ -30,23 +30,6 @@ We can make use of any IDE we would like, but I have downloaded Anaconda and I a
 
 The below code should be in the .py file. Notice, I have included the full path to the CSV file. If your .py file is not in the same directory, you should use the full path. Otherwise you can simply put “MyData.csv” instead of the full path.
 
-<h3>Python Code</h3>
-
-<pre><code id="python-code">Loading code...</code></pre>
-
-<script>
-fetch("https://raw.githubusercontent.com/fionaeliza/data.analytics/main/Module1/FionaDean_Module1.py")
-    .then(response => {
-        if (!response.ok) {
-            throw new Error("Could not load Python file");
-        }
-        return response.text();
-    })
-    .then(code => {
-        document.getElementById("python-code").textContent = code;
-    })
-    .catch(error => {
-        document.getElementById("python-code").textContent =
-            "Unable to load Python code.";
-    });
-</script>
+{% highlight python %}
+{% include python/FionaDean_Module1.py %}
+{% endhighlight %}
