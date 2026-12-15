@@ -1,0 +1,34 @@
+name: Publish Python Code
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout blog
+        uses: actions/checkout@v4
+
+      - name: Checkout private Python repository
+        uses: actions/checkout@v4
+        with:
+          repository: fionaeliza/data.analytics
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: private-code
+          persist-credentials: false
+
+      - name: Copy Python file
+        run: |
+          mkdir -p _includes/python
+          cp private-code/Module1/FionaDean_Module1.py \
+             _includes/python/FionaDean_Module1.py
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
