@@ -32,3 +32,8 @@ The below code should be in the .py file. Notice, I have included the full path 
 
 {% include python/FionaDean_Module1.md %}
 
+Once you have saved it with the appropriate name in Spyder it should look something like this. You can hit the green arrow Run button to run the program.
+
+![Spyder_run]({{ '/photos/Module1/Spyder_run.png' | relative_url }})
+
+
