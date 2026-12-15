@@ -12,7 +12,7 @@ This is my very first post using GitHub Pages and Minima.
 
 <!--more-->
 
-![Directory]({{ '/Photos/Directory.png' }})
+![Directory]({{ '/photos/Directory.png' }})
 
 ## A Little About Me
 
