@@ -46,23 +46,23 @@ Created on Tue Dec 15 13:50:07 2026
 
 import pandas as pd
 
-##ensure either .py file is in same directory as MyData.csv
-##alternatively, use full path like below
+## Ensure either .py file is in same directory as MyData.csv
+## or alternatively, use full path like below
 df = pd.read_csv(r"C:\Module1\MyData.csv")
 
-#df is now a dataframe containing the contents of MyData.csv
-#print the list of column names from the df
+# df is now a dataframe containing the contents of MyData.csv
+# print the list of column names from the df
 print(df.columns.to_list())
 
-#get the list of columns with a longer than 6 char name
+# get the list of columns with a longer than 6 char name
 to_delete = []
 for col in df.columns.to_list():
     if len(col) > 6:
         to_delete.append(col)
 
-#delete the columns that have a longer than 6 char name
+# delete the columns that have a longer than 6 char name
 df = df.drop(columns=to_delete)
 
-#print the df so you can see the changes. Longer column names do not exist.
+# print the df so you can see the changes. Longer column names do not exist.
 print(df)
 ```
