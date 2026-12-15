@@ -30,39 +30,23 @@ We can make use of any IDE we would like, but I have downloaded Anaconda and I a
 
 The below code should be in the .py file. Notice, I have included the full path to the CSV file. If your .py file is not in the same directory, you should use the full path. Otherwise you can simply put “MyData.csv” instead of the full path.
 
+<h3>Python Code</h3>
 
-```
-"""
-Created on Tue Dec 15 13:50:07 2026
+<pre><code id="python-code">Loading code...</code></pre>
 
-@author: deanf
-"""
-
-#######################
-## Module 1 Exercise Using Python
-## Fiona Dean
-## deanf@oregonstate.edu
-#######################
-
-import pandas as pd
-
-## Ensure either .py file is in same directory as MyData.csv
-## or alternatively, use full path like below
-df = pd.read_csv(r"C:\Module1\MyData.csv")
-
-# df is now a dataframe containing the contents of MyData.csv
-# print the list of column names from the df
-print(df.columns.to_list())
-
-# get the list of columns with a longer than 6 char name
-to_delete = []
-for col in df.columns.to_list():
-    if len(col) > 6:
-        to_delete.append(col)
-
-# delete the columns that have a longer than 6 char name
-df = df.drop(columns=to_delete)
-
-# print the df so you can see the changes. Longer column names do not exist.
-print(df)
-```
+<script>
+fetch("https://raw.githubusercontent.com/fionaeliza/data.analytics/main/Module1/FionaDean_Module1.py")
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("Could not load Python file");
+        }
+        return response.text();
+    })
+    .then(code => {
+        document.getElementById("python-code").textContent = code;
+    })
+    .catch(error => {
+        document.getElementById("python-code").textContent =
+            "Unable to load Python code.";
+    });
+</script>
