@@ -12,6 +12,8 @@ This is my very first post using GitHub Pages and Minima.
 
 <!--more-->
 
+![Directory](/photos/Module1/Directory.png)
+
 ## A Little About Me
 
 Here's where I can write whatever I want.
