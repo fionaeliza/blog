@@ -1,3 +1,6 @@
 title: Fiona Dean | Projects & Insights
 description: A little corner of the internet to share projects and thoughts.
 theme: minima
+
+minima:
+  show_excerpts: true
