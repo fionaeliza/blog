@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Digital Behavior and Human Well-Being"
-permalink: /project/
+permalink: /digitalbehaviorproject/
 ---
 
 ## Table of Contents
