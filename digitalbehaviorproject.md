@@ -21,7 +21,8 @@ This project will investigate the relationships between social media engagement,
 - Exploration
 - Statistical Investigation
 - Visualizations
-This will help to identify and document whether measureable differences in social media usage are associated with higher levels of stress and variations in reported happiness levels. Additional analysis will include such things as stress levels, demographic characteristics and other available variables. Rather than assuming that social media has either a positive or negative effect on well-being, this investigation will take an eveidence-based, exploratory approach. Findings will be evaluated within the context of the dataset, biases will be discussed, as well as a distinction between correlation and causation. Ultimately we hope the project will translate the data into meaningful insights about digital behavior and mental health.
+
+This report will help to identify and document whether measureable differences in social media usage are associated with higher levels of stress and variations in reported happiness levels. Additional analysis will include such things as stress levels, demographic characteristics and other available variables. Rather than assuming that social media has either a positive or negative effect on well-being, this investigation will take an eveidence-based, exploratory approach. Findings will be evaluated within the context of the dataset, biases will be discussed, as well as a distinction between correlation and causation. Ultimately we hope the project will translate the data into meaningful insights about digital behavior and mental health.
 
 ![Social Media]({{ '/photos/Module1/social_media_mental_health.png' | relative_url }})
 
