@@ -5,8 +5,12 @@ theme: minima
 minima:
   show_excerpts: true
 
-markdown: kramdown
+collections:
+  submissions:
+    output: true
+    permalink: /submissions/:name/
 
+markdown: kramdown
 kramdown:
   auto_ids: true
   toc_levels: 1..3
