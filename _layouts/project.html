@@ -1,0 +1,55 @@
+---
+layout: default
+---
+<div class="project-container">
+  <article class="project-content">
+    <header class="post-header">
+      <h1 class="post-title">{{ page.title | escape }}</h1>
+      {%- if page.date -%}
+        <p class="post-meta">{{ page.date | date: "%b %-d, %Y" }}</p>
+      {%- endif -%}
+    </header>
+
+    <div class="post-content">
+      {{ content }}
+    </div>
+  </article>
+
+  {% include project-sidebar.html %}
+</div>
+
+<style>
+  .project-container {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+  }
+  .project-content {
+    flex: 1;
+    min-width: 0;
+  }
+  .project-sidebar {
+    width: 220px;
+    flex-shrink: 0;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-left: 3px solid #e8e8e8;
+    border-radius: 4px;
+  }
+  .project-sidebar h3 {
+    margin-top: 0;
+    font-size: 1.05rem;
+  }
+  .project-sidebar ul {
+    margin-bottom: 0;
+    padding-left: 1.2rem;
+  }
+  @media (max-width: 768px) {
+    .project-container {
+      flex-direction: column;
+    }
+    .project-sidebar {
+      width: 100%;
+    }
+  }
+</style>
