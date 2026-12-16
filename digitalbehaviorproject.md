@@ -36,16 +36,16 @@ Licensed under CC BY 4.0.
 
 ## Research Questions
 
-What relationship, if any, exists between daily social media usage and self-reported happiness?
-Is increased screen time associated with higher reported stress levels?
-What is the relationship between self-reported stress and happiness?
-How do social media usage patterns differ across age groups and genders?
-Are certain social media platforms associated with higher levels of reported happiness?
-Does the relationship between screen time and happiness vary across age groups and genders?
-Which variables exhibit the strongest statistical associations with self-reported happiness?
-Is the number of days spent without social media associated with differences in stress levels or happiness?
-Can combinations of behavioral and demographic variables help distinguish between the dataset's three happiness categories?
-What relationships exist between exercise duration, sleep quality, and self-reported happiness?
+1. What relationship, if any, exists between daily social media usage and self-reported happiness?
+2. Is increased screen time associated with higher reported stress levels?
+3. What is the relationship between self-reported stress and happiness?
+4. How do social media usage patterns differ across age groups and genders?
+5. Are certain social media platforms associated with higher levels of reported happiness?
+6. Does the relationship between screen time and happiness vary across age groups and genders?
+7. Which variables exhibit the strongest statistical associations with self-reported happiness?
+8. Is the number of days spent without social media associated with differences in stress levels or happiness?
+9. Can combinations of behavioral and demographic variables help distinguish between the dataset's three happiness categories?
+10. What relationships exist between exercise duration, sleep quality, and self-reported happiness?
 
 ---
 
