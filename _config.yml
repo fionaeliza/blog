@@ -1,0 +1,9 @@
+title: Fiona Dean | Projects & Insights
+description: 
+theme: minima
+
+minima:
+  show_excerpts: true
+
+# Keeps top nav bar empty so links don't clutter the header
+header_pages: []
