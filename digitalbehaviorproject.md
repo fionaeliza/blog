@@ -3,10 +3,8 @@ layout: page
 title: "Digital Behavior and Human Well-Being"
 permalink: /digitalbehaviorproject/
 ---
-<p align="center">
-  by Fiona Dean<br>
-  deanf@oregonstate.edu
-</p>
+
+  by Fiona Dean, deanf@oregonstate.edu
 
 ## Table of Contents
 {: .no_toc }
