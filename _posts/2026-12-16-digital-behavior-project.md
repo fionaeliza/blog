@@ -3,7 +3,7 @@ layout: project
 title: "Digital Behavior and Human Well-Being"
 nav_title: "Overall Project"
 date: 2026-12-16
-permalink: /digitalbehaviorproject/module-1/
+permalink: /digitalbehaviorproject/
 ---
 
   by Fiona Dean, deanf@oregonstate.edu
