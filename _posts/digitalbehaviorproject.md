@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Digital Behavior and Human Well-Being"
 permalink: /digitalbehaviorproject/
 ---
