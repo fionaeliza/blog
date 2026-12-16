@@ -7,11 +7,10 @@ By Fiona Dean
 deanf@oregonstate.edu
 
 ## Table of Contents
+{: .no_toc }
 
-1. [Introduction](#1-introduction)
-2. [Analysis](#2-analysis)
-   - [About the Data](#about-the-data)
-   - [Variables and Types](#variables-and-types)
+1. TOC
+{:toc}
 
 ---
 
