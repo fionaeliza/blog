@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: page
 title: "Digital Behavior and Human Well-Being - Module 1"
 nav_title: "Module 1"
 permalink: /submissions/CS332_Project_FionaDean_Module1/
