@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: project
 title: "Digital Behavior and Human Well-Being - Module 1"
 nav_title: "Module 1"
 permalink: /digitalbehaviorproject/module-1
