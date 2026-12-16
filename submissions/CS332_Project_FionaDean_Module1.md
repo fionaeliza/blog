@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Digital Behavior and Human Well-Being"
-permalink: /digitalbehaviorproject/
+title: "Digital Behavior and Human Well-Being - Module 1"
+permalink: /submissions/CS332_Project_FionaDean_Module1/
 ---
 
   by Fiona Dean, deanf@oregonstate.edu
