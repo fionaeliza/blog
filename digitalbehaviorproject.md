@@ -3,6 +3,8 @@ layout: page
 title: "Digital Behavior and Human Well-Being"
 permalink: /digitalbehaviorproject/
 ---
+By Fiona Dean
+deanf@oregonstate.edu
 
 ## Table of Contents
 
@@ -22,7 +24,9 @@ This project will investigate the relationships between social media engagement,
 - Statistical Investigation
 - Visualizations
 
-This report will help to identify and document whether measureable differences in social media usage are associated with higher levels of stress and variations in reported happiness levels. Additional analysis will include such things as stress levels, demographic characteristics and other available variables. Rather than assuming that social media has either a positive or negative effect on well-being, this investigation will take an eveidence-based, exploratory approach. Findings will be evaluated within the context of the dataset, biases will be discussed, as well as a distinction between correlation and causation. Ultimately we hope the project will translate the data into meaningful insights about digital behavior and mental health.
+Social media has become an integral part of everyday life, influencing how we communicate, access information, and interact with others. While these platforms provide opportunities for social connection, questions remain about how digital engagement relates to mental health and overall well-being. Understanding these relationships is important not only for individual users but also for researchers, healthcare professionals, and organizations interested in promoting healthier digital habits. Factors such as sleep quality, physical activity, and time spent away from social media may also contribute to differences in reported happiness. By examining these variables together, this project will explore whether identifiable patterns exist across different demographic groups and social media platforms. It is important to recognize that statistical associations do not necessarily establish causation, as multiple factors may influence an individual's well-being. This analysis will therefore focus on identifying meaningful relationships while acknowledging the limitations of the available data.
+
+This report will help to identify and document whether measureable differences in social media usage are associated with higher levels of stress and variations in reported happiness levels. Additional analysis will include such things as stress levels, demographic characteristics and other available variables. Rather than assuming that social media has either a positive or negative effect on well-being, this investigation will take an eveidence-based, exploratory approach. Findings will be evaluated within the context of the dataset, biases will be discussed, as well as a distinction between correlation and causation. Ultimately we hope the project will translate the data into meaningful insights about digital behavior and mental health. The analysis will also explore how lifestyle factors, including sleep quality and physical activity, relate to reported happiness. Examining these variables together may reveal patterns that would otherwise be overlooked when evaluating social media usage independently.
 
 ![Social Media]({{ '/photos/Module1/social_media_mental_health.png' | relative_url }})
 
@@ -59,9 +63,7 @@ Licensed under CC BY 4.0.
 
 ### Variables and Types
 
-The dataset contains nine descriptive variables and one label.
-Each variable is classified as quantitative or qualitative based
-on the type of information it represents.
+The dataset contains nine descriptive variables and one label. Each variable is classified as quantitative or qualitative based on the type of information it represents.
 
 | Variable | Type | Description |
 |---|---|---|
