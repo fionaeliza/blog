@@ -67,7 +67,7 @@ The dataset contains nine descriptive variables and one label. Each variable is 
 | Variable | Type | Description |
 |---|---|---|
 | `User_ID` | Qualitative | A unique identifier assigned to each individual in the dataset. Each identifier begins with the letter "U" followed by three digits. It does not represent a numerical measurement. |
-| `Age` | Quantitative | Represents an individual's age in years as a numerical value. This variable may help identify differences across age groups. |
+| `Age` | Quantitative | Represents an individual's age in years. Age is represented using a numerical value. This variable may help identify differences across age groups. |
 | `Gender` | Qualitative | Represents an individual's self-identified gender. Values are categorical and have no inherent numerical order. This variable may help identify demographic differences. |
 | `Daily_Screen_Time_hrs` | Quantitative | Measures the average number of hours an individual spends using social media on days when they are active. Individuals may not use social media every day. This variable provides a measure of daily engagement on screens. |
 | `Sleep_Quality_1_10` | Qualitative | Represents an individual's self-reported sleep quality on a scale from 1 to 10. A rating of 1 indicates the worst sleep quality. This variable may help identify relationships between sleep quality and digital behavior. |
